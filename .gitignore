@@ -1,0 +1,15 @@
+# Python cache and bytecode
+__pycache__/
+**/__pycache__/
+_pycache_/
+*.py[cod]
+
+# Log outputs (keep logging source code, ignore generated outputs)
+logs/**/*.log
+logs/**/*.jsonl
+logs/**/conversation_*.jsonl
+logs/**/events.jsonl
+
+# Optional local env files
+.env
+.env.*
