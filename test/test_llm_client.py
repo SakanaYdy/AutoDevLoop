@@ -1,4 +1,4 @@
-from ..tools.langgraph_qwen_client import LLMClient
+from ..client.langgraph_qwen_client import LLMClient
 
 if __name__ == "__main__":
     llm_client = LLMClient()

@@ -4,11 +4,11 @@ from typing import Any, Callable, Dict, List, Optional
 
 try:
     from ..logs.decorators import log_execution, record_dialog
-    from ..tools.langgraph_qwen_client import LangGraphQwenClient
+    from ..client.langgraph_qwen_client import LangGraphQwenClient
 except ImportError:
     # Fallback for direct script execution outside package mode.
     from logs.decorators import log_execution, record_dialog
-    from tools.langgraph_qwen_client import LangGraphQwenClient
+    from client.langgraph_qwen_client import LangGraphQwenClient
 
 
 class PlannerAgent:
